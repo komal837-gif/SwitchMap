@@ -3,7 +3,10 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  SHOW_URL:'https://api.tvmaze.com',
+  PROD_URL:'https://dummyjson.com'
+
 };
 
 /*
